@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "ledcontrol-d8bf1",
+          "appId": "1:746129139585:android:2f92ae81dbd6ad7dd9aa80",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "ledcontrol-d8bf1",
+          "configurations": {
+            "android": "1:746129139585:android:2f92ae81dbd6ad7dd9aa80",
+            "web": "1:746129139585:web:4ea4222d6dbac915d9aa80"
+          }
+        }
+      }
+    }
+  }
+}
